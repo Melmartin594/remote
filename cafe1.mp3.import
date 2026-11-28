@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/cafe1.mp3-1911910ba8cab94a124758b6879db010.mp3str"
+
+[deps]
+
+source_file="res://web_build/cafe1.mp3"
+dest_files=[ "res://.import/cafe1.mp3-1911910ba8cab94a124758b6879db010.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0
